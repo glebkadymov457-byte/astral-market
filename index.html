@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TON Portal Market</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+
+<div class="portal">
+    <h1>TON PORTAL MARKET</h1>
+
+    <p>
+        Оплата через CryptoBot:
+        <b>@CryptoBot → Send TON</b>
+    </p>
+
+    <div class="wallet">
+        Адрес для перевода:
+        <div class="addr">
+            UQDshc_H_RAJNi5CG1oBQfUQ1lQBB6tz54Kf2h756Xp1461q
+        </div>
+    </div>
+
+    <div class="catalog">
+        <h2>Каталог</h2>
+        <div id="items"></div>
+    </div>
+
+    <div class="pay">
+        <h2>Введите сумму TON для оплаты</h2>
+        <input id="amount" type="number" placeholder="Например: 2.5">
+        <button onclick="makePayment()">Создать оплату</button>
+    </div>
+
+    <div class="balance">
+        <p>Ваш баланс: <span id="balance">0</span> TON</p>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
